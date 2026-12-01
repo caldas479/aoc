@@ -63,11 +63,3 @@ for rates in ratings.split('\n'):
 	if accept(x,m,a,s):
 		ans += x+m+a+s
 print(ans)
-
-for x in range(1,4000):
-	for m in range(1,4000):
-		for a in range(1,4000):
-			for s in range(1,4000):
-				if accept(x,m,a,s):
-					ans+=x+m+a+s
-print(ans)

@@ -18,8 +18,7 @@ def dfs(r, c, visited):
         return 1
     
     max_path_length = 0
-    
-    if grid[r][c] in dirs and False:
+    if grid[r][c] in dirs:
         dr,dc = dirs[grid[r][c]]
         nr, nc = r + dr, c + dc
         if is_valid(nr, nc) and (nr, nc) not in visited:
@@ -31,8 +30,7 @@ def dfs(r, c, visited):
             if is_valid(nr, nc) and (nr, nc) not in visited:
                 path_length = dfs(nr, nc, visited)
                 max_path_length = max(max_path_length, path_length)
-                print(max_path_length)
-    
+
     visited.remove((r, c))  # Backtrack
 
     return max_path_length + 1
@@ -43,3 +41,4 @@ for c in range(C):
         longest_hike = max(longest_hike, dfs(0, c, set()))
 
 print(longest_hike)
+
